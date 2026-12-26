@@ -11,3 +11,4 @@ In the main ZAP repos:
 * The CLA in [zaproxy](https://github.com/zaproxy/zaproxy/blob/main/CLA.md) is the definitive version.
 
 If you would like to agree to the ZAP CLA but do not have a PR ready to submit to the ZAP repos then you can submit a dummy one to this repo - we don't need the PR to be merged so can then just close it.
+
